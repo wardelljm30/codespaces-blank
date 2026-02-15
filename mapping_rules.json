@@ -1,0 +1,32 @@
+[
+  {
+    "rule_id": "rule_example_001",
+    "name": "Convert ACC to ACCOUNT Prefix",
+    "description": "Replaces 'ACC' prefix with 'ACCOUNT' in account numbers",
+    "rule_type": "prefix_replace",
+    "pattern": "ACC",
+    "replacement": "ACCOUNT",
+    "enabled": true,
+    "created_at": "2024-02-15T10:00:00.000000"
+  },
+  {
+    "rule_id": "rule_example_002",
+    "name": "Uppercase All Characters",
+    "description": "Converts account numbers to uppercase",
+    "rule_type": "custom",
+    "pattern": "",
+    "replacement": "account_number.upper()",
+    "enabled": true,
+    "created_at": "2024-02-15T10:05:00.000000"
+  },
+  {
+    "rule_id": "rule_example_003",
+    "name": "Remove Hyphens",
+    "description": "Removes all hyphen characters from account numbers",
+    "rule_type": "custom",
+    "pattern": "",
+    "replacement": "account_number.replace('-', '')",
+    "enabled": false,
+    "created_at": "2024-02-15T10:10:00.000000"
+  }
+]
